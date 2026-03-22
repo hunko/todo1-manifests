@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: todo1
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: todo1
+  template:
+    metadata:
+      labels:
+        app: todo1
+    spec:
+      containers:
+      - name: todo1
+        image: hunko/todo1-app:latest
+        ports:
+        - containerPort: 3000
