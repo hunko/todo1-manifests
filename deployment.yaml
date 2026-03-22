@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: todo1
-        image: hunko/todo1-app:latest
+        image: hunko/todo1-app:v2
         ports:
         - containerPort: 3000
